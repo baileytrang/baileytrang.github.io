@@ -291,7 +291,7 @@ a:hover {
 
 .latest-news li {
     position: relative;
-    padding: 10px 4px 10px 26px;
+    padding: 5px 4px 5px 26px;
     border-bottom: 1px dashed var(--line);
     opacity: 0;
     transform: translateY(12px);
@@ -317,7 +317,7 @@ a:hover {
     content: "";
     position: absolute;
     left: 4px;
-    top: 18px;
+    top: 13px;
     width: 8px;
     height: 8px;
     border-radius: 50%;
@@ -683,7 +683,8 @@ a.pub-title:hover {
 
 .venue {
     margin: 0 0 8px;
-    color: var(--ink-muted);
+    color: #000;
+    font-weight: 700;
     font-size: 0.9rem;
 }
 
