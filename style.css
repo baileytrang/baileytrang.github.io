@@ -699,35 +699,6 @@ a.pub-title:hover {
     transition: color 0.2s ease;
 }
 
-.pub-links .sep {
-    margin: 0 6px;
-    color: var(--line);
-}
-
-.bibtex {
-    display: none;
-    margin-top: 12px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: var(--bg-soft);
-    overflow: auto;
-    animation: fadeIn 0.3s ease;
-}
-
-.bibtex pre {
-    margin: 0;
-    padding: 14px 16px;
-}
-
-.bibtex code {
-    font-family: 'SF Mono', 'Menlo', 'Consolas', monospace;
-    font-size: 0.8rem;
-    line-height: 1.55;
-    color: var(--ink-soft);
-    white-space: pre-wrap;
-    word-break: break-word;
-}
-
 /* ---------- Keyframes ---------- */
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(10px); }
